@@ -220,10 +220,9 @@ See [Section 16](#16-endpoint-inventory) for the authoritative per-device list.
 | `BR-A-SWITCH` ↔ `BR-A-R1` | 1 active | Static `Po1` (switch side) | Only `G0/2` is cabled; router `G0/0/1` is a plain 802.1Q trunk with subinterfaces (no port-channel) |
 | `BR-B-SWITCH` ↔ `BRB-R1` | 1 | Trunk | `G0/2` ↔ `G0/0/1`; native 999, VLAN 10/20 |
 
-The full 56-link table is in [Appendix B](#appendix-b--physical-link-table).![alt text]()
+The full 56-link table is in [Appendix B](#appendix-b--physical-link-table).
 
 ### 4.3 Endpoint attachment style
-![alt text](Logistics Network Topology.png)
 - At HQ, the Sales, Admin, IT, and HR PCs are **daisy-chained behind 7960 IP phones**: PC → phone PC port → phone switch port. The switch port carries `switchport access vlan <data>` plus `switchport voice vlan 40`.
 - Guest PCs connect directly to `HQ-ASW1 Fa0/3-4` in VLAN 20.
 - The HQ core printer and servers connect directly to `HQ-ASW2` (VLAN 70 and VLAN 60).
@@ -234,11 +233,11 @@ The full 56-link table is in [Appendix B](#appendix-b--physical-link-table).![al
 
 **Packet Tracer topology** (HQ in OSPF area 0, Branch A in area 1, Branch B in area 2):
 
-![Packet Tracer logistics network topology][Logistics Network Topology.png]
+![Packet Tracer logistics network topology](images\Logistics_Network_Topology.png)
 
 **GNS3 topology** (routers, multilayer and access switches, and VPCS hosts):
 
-![GNS3 logistics network topology][GNS3-TOPOLOGY.png]
+![GNS3 logistics network topology](images\GNS3_TOPOLOGY.png)
 
 The GNS3 build is a reduced version of the design and uses its own device and interface names. It also has an IPv6 subnet on the ISP link (`2001:DB8:ABCD:200::/64`), which the Packet Tracer configuration does not have.
 
@@ -1510,19 +1509,19 @@ Output of `show ipv6 route ospf` from the GNS3 build.
 
 **HQ-R1**
 
-![HQ-R1 OSPFv3 routes][HQ-R1 IPV6 OSPF ROUTE.png]
+![HQ-R1 OSPFv3 routes](images\HQ-R1_IPV6_OSPF_ROUTE.png)
 
 **HQ-DSW-1**
 
-![HQ-DSW-1 OSPFv3 routes][HQ-DSW-1 IPV6 OSPF ROUTE.png]
+![HQ-DSW-1 OSPFv3 routes](images\HQ-DSW-1_IPV6_OSPF ROUTE.png)
 
 **BR-A-R1**
 
-![BR-A-R1 OSPFv3 routes][BR-A IPV6 OSPF ROUTE.png]
+![BR-A-R1 OSPFv3 routes](images\BR-A_IPV6_OSPF_ROUTE.png)
 
 **BR-B-R1**
 
-![BR-B-R1 OSPFv3 routes][BR-B IPV6 OSPF ROUTE.png]
+![BR-B-R1 OSPFv3 routes](images\BR-B_IPV6_OSPF_ROUTE.png)
 
 Observations from these captures:
 
