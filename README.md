@@ -7,3 +7,4 @@ Softwares used:
 
 ## Projects
 - [Hotel Network Project](Hotel%20Network%20Project/) -VLANs, ACLs, OSPF, NAT/PAT, WLC, VOIP
+- [Logistics Network project](Logistics%20Network%20Project/) - VLSM, VLANs, EtherChannel, Rapid PVST+, HSRP, multi-area OSPFv2/OSPFv3, IPv6, ACLs, NAT/PAT, DHCP, VOIP
