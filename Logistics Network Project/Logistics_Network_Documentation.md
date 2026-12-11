@@ -233,11 +233,11 @@ The full 56-link table is in [Appendix B](#appendix-b--physical-link-table).
 
 **Packet Tracer topology** (HQ in OSPF area 0, Branch A in area 1, Branch B in area 2):
 
-![Packet Tracer logistics network topology](images\Logistics_Network_Topology.png)
+![Packet Tracer logistics network topology](images/Logistics_Network_Topology.png)
 
 **GNS3 topology** (routers, multilayer and access switches, and VPCS hosts):
 
-![GNS3 logistics network topology](images\GNS3_TOPOLOGY.png)
+![GNS3 logistics network topology](images/GNS3_TOPOLOGY.png)
 
 The GNS3 build is a reduced version of the design and uses its own device and interface names. It also has an IPv6 subnet on the ISP link (`2001:DB8:ABCD:200::/64`), which the Packet Tracer configuration does not have.
 
@@ -1509,19 +1509,19 @@ Output of `show ipv6 route ospf` from the GNS3 build.
 
 **HQ-R1**
 
-![HQ-R1 OSPFv3 routes](images\HQ-R1_IPV6_OSPF_ROUTE.png)
+![HQ-R1 OSPFv3 routes](images/HQ-R1_IPV6_OSPF_ROUTE.png)
 
 **HQ-DSW-1**
 
-![HQ-DSW-1 OSPFv3 routes](images\HQ-DSW-1_IPV6_OSPF ROUTE.png)
+![HQ-DSW-1 OSPFv3 routes](images/HQ-DSW-1_IPV6_OSPF ROUTE.png)
 
 **BR-A-R1**
 
-![BR-A-R1 OSPFv3 routes](images\BR-A_IPV6_OSPF_ROUTE.png)
+![BR-A-R1 OSPFv3 routes](images/BR-A_IPV6_OSPF_ROUTE.png)
 
 **BR-B-R1**
 
-![BR-B-R1 OSPFv3 routes](images\BR-B_IPV6_OSPF_ROUTE.png)
+![BR-B-R1 OSPFv3 routes](images/BR-B_IPV6_OSPF_ROUTE.png)
 
 Observations from these captures:
 
